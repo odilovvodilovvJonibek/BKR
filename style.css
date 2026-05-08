@@ -1,17 +1,13 @@
 * {
-    font-family: sans-serif;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-a {
-    text-decoration: none;
-}
-
 body {
+    font-family: 'DM Sans', sans-serif;
     line-height: 1.6;
-    color: #000;
+    color: #171B1B;
     background-color: #fff;
 }
 
@@ -21,1090 +17,987 @@ body {
     padding: 0 135px;
 }
 
-.bakery-title {
+/* Typography */
+h1, h2, h3, h4, .bakery-title, .hero__title, .about__title, .features__title {
     font-family: 'Ultra', serif;
     font-weight: 400;
-    font-size: 56px;
-    line-height: 64px;
-    color: #171B1B;
-    letter-spacing: 0px;
-
 }
 
-.button {
+/* Buttons */
+.btn {
     display: inline-block;
     padding: 12px 24px;
-    border-radius: 4px;
-    border-radius: 4px;
-    font-size: 13px;
+    border: none;
+    cursor: pointer;
     font-weight: 700;
-    transition: 0.3s;
-
+    transition: all 0.3s ease;
+    text-decoration: none;
 }
 
-.button--primary {
-    background-color: #ff7500;
+.btn--primary {
+    background-color: #000;
+    color: #fff;
+    padding: 14px 48px;
+}
+
+.btn--primary:hover {
+    background-color: #333;
+}
+
+.btn--outline {
+    background: transparent;
+    border: 2px solid #171B1B3D;
+    color: #171B1B;
+    padding: 12px 40px;
+}
+
+.btn--outline:hover {
+    border-color: #171B1B;
+}
+
+.btn--light {
+    border-color: rgba(255,255,255,0.3);
     color: #fff;
 }
 
-.button--primary:hover {
-    opacity: 0.85;
+.btn--light:hover {
+    border-color: #fff;
 }
 
+/* Header */
 .header {
     background-color: #fff;
+    padding: 20px 0;
 }
 
 .header__container {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
-.header__logo-img {
-    height: 35px;
+.bakery-title {
+    font-size: 56px;
+    line-height: 1.14;
 }
 
 .header__list {
     display: flex;
     list-style: none;
-    gap: 30px;
-    padding-right: 400px;
+    gap: 40px;
 }
 
 .header__link {
-    font-family: "DM Sans";
     font-weight: 700;
     font-size: 16px;
     color: #000;
+    text-decoration: none;
     text-transform: uppercase;
-    transition: color 0.3s ease;
+    transition: color 0.3s;
 }
 
 .header__link:hover {
-    color: #92908e;
-}
-
-.header__link--active::after {
-    content: "";
-    position: absolute;
-    bottom: -5px;
-    left: 0;
-    width: 100%;
-    height: 2px;
-    background-color: #4a4a4999;
+    color: #FBB65F;
 }
 
 .header__button {
-    width: 138px;
-    height: 48px;
-    background-color: #000000;
+    background-color: #000;
     color: #fff;
-    border: 1px;
-    border-radius: 2px;
-    font-weight: bold;
+    border: none;
+    padding: 12px 30px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s;
 }
 
 .header__button:hover {
-    opacity: 0.9;
+    background-color: #333;
 }
 
-
-/* hero section boshlandi */
-
-.content {
-    display: flex;
-}
-
+/* Hero Section */
 .hero {
     background-color: #E7D4BE70;
+    padding: 60px 0;
 }
 
-.hero-text {
-    padding-top: 160px;
+.hero__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
 }
 
-.hero-title {
-    width: 467px;
-    height: 240px;
-    font-family: "Ultra";
-    font-weight: 400;
-    font-size: 72px;
+.hero__text-wrapper {
+    flex: 1;
 }
 
-.hero-img {
-    width: 760px;
-    height: 810px;
-    margin-left: 118px;
-}
-
-.hero-text {
-    font-family: "DM Sans";
-    font-weight: 400;
+.hero__subtitle {
     font-size: 32px;
-    line-height: 32px;
+    margin-bottom: 20px;
 }
 
-/* big section boshlash */
+.hero__title {
+    font-size: 72px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    max-width: 467px;
+}
 
-.contnet {
+.hero__description {
+    font-size: 16px;
+    color: #666;
+    max-width: 400px;
+}
+
+.hero__image-wrapper {
+    flex: 1;
+}
+
+.hero__image {
+    width: 100%;
+    max-width: 760px;
+    height: auto;
+}
+
+/* About Section */
+.about {
+    padding: 100px 0;
+}
+
+.about__content {
     display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
 }
 
-.big-sec {
-    background-image: url(img/2\ section\ fon.png);
+.about__image-wrapper {
+    flex: 1;
 }
 
-.big-sec {
-    padding-top: 160px;
+.about__image-card {
+    position: relative;
+}
+
+.about__img--main {
+    width: 100%;
+    max-width: 500px;
     border-radius: 10px;
-    padding-left: 54px;
 }
 
-.big-section {
-    padding-left: 130px;
-    padding-top: 151px;
+.about__img--secondary {
+    position: absolute;
+    bottom: -30px;
+    right: -30px;
+    max-width: 200px;
 }
 
-.big-text {
-    padding-bottom: 16px;
-    font-family: "Oswald";
-    font-weight: 400;
+.about__info {
+    flex: 1;
+}
+
+.about__subtitle {
+    font-family: 'Oswald', sans-serif;
     font-size: 16px;
-    line-height: 32px;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
 }
 
-.big-title {
-    font-family: "Ultra";
-    font-weight: 700;
+.about__title {
     font-size: 56px;
-    line-height: 64px;
+    line-height: 1.14;
+    margin-bottom: 40px;
 }
 
-.big-01 {
-    padding-top: 60px;
+.about__number {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
 }
 
-.big-text {
-    width: 370px;
-    padding-top: 12px;
-    font-family: "Oswald";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 32px;
+.about__text {
+    margin-bottom: 20px;
+    max-width: 370px;
 }
 
-.big-ul {
+.about__list {
     list-style: none;
+    padding-left: 0;
 }
 
-.big-link {
-    padding-bottom: 16px;
+.about__list li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 20px;
 }
 
-.up {
-    border-radius: 24px;
-    color: white;
-    width: 48px;
-    height: 48px;
-    background-color: #000;
-    margin-bottom: 8px;
+.about__list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #FBB65F;
 }
 
-.in {
-    border-radius: 24px;
-    color: white;
-    width: 48px;
-    height: 48px;
-    background-color: #000;
+/* Features Section */
+.features {
+    padding: 100px 0;
+    background-color: #fff;
 }
 
-.big-subtext {
-    padding-left: 52px;
+.features__header {
+    text-align: center;
+    margin-bottom: 60px;
 }
 
-/* bakend section boshlandi */
-.wrapper-card {
+.features__subtitle {
+    font-family: 'Oswald', sans-serif;
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+.features__title {
+    font-size: 40px;
+}
+
+.features__grid {
     display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
 }
 
-.baked-title {
-    font-family: "Ultra";
-    font-weight: 400;
-    font-size: 40px;
-    line-height: 48px;
+.feature-card {
+    flex: 1;
+    min-width: 280px;
+    text-align: center;
+    padding: 40px 30px;
+    transition: transform 0.3s;
 }
 
-.baked-card {
-    width: 400px;
-    height: 384px;
+.feature-card:hover {
+    transform: translateY(-10px);
 }
 
-.baked-text {
-
-    color: #3333337F;
-    width: 306px;
-    height: 69px;
-    font-family: "DM Sans";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 32px;
-}
-
-.bakend-title-text {
-    padding-left: 40px;
-    padding-bottom: 70px;
-
-}
-
-.baked-text1 {
-    width: 370px;
-    padding-top: 12px;
-    font-family: "Oswald";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 32px;
-    padding-left: 150px;
-    padding-bottom: 18px;
-    padding-top: 185px;
-}
-
-.baked-text-bem {
-    font-family: "Oswald";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 32px;
-    padding-left: 500px;
-    padding-bottom: 18px;
-    padding-top: 185px;
-}
-
-.baked-title-bem {
-    font-family: "Ultra";
-    font-weight: 400;
-    font-size: 40px;
-    line-height: 48px;
-    padding-left: 350px;
-}
-
-.baked-card-bm {
-    width: 400px;
-    height: 416px;
+.feature-card--highlight {
     background-color: #F9BF77;
 }
 
-.bakend-img {
-    padding-top: 72px;
-    padding-left: 62px;
+.feature-card__icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 30px;
 }
 
-.baked-title {
-    padding-left: 62px;
+.feature-card__title {
+    font-family: 'Ultra', serif;
+    font-size: 40px;
+    margin-bottom: 18px;
 }
 
-.baked-text {
-    padding-left: 62px;
+.feature-card__text {
+    color: #666;
+    max-width: 300px;
+    margin: 0 auto;
 }
 
-.baked-title {
-    padding-top: 59px;
-    padding-bottom: 18px;
-}
-
-/* kurasan section boshalndi */
-
-
-.kurasan {
-    padding-bottom: 100px;
-    margin-top: 176px;
-    padding-top: 100px;
-    background-color: #00000054;
-}
-
-.content {
-    display: flex;
-}
-
-.kurasan-img {
-    padding-left: 167px;
-}
-
-.kurasan-box {
-    padding-left: 286px;
-}
-
-.kurasan-text {
-    font-family: "Oswald";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 32px;
-}
-
-.kurasan-title {
-    font-family: "Ultra";
-    font-weight: 700;
-    font-size: 56px;
-    line-height: 64px;
-    letter-spacing: 0px;
-
-}
-
-/* Products section boashlandi */
-
-.Products__card {
-    width: 770px;
-    background-image: url(img/Homemade\ \ Bread.png);
-    margin-top: 200px;
-    padding-bottom: 69px;
-    height: 400px;
-    top: 3440px;
-    left: 135px;
-    opacity: 1;
-}
-
-.title-Products {
-    padding-top: 108px;
-    width: 519px;
-    height: 128px;
-}
-
-.Products__card {
-    display: flex;
+/* Video Section */
+.video-section {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1920x600');
+    background-size: cover;
+    background-position: center;
+    padding: 150px 0;
     color: #fff;
-
 }
 
-.Products-text {
-    width: 650px;
-    height: 128px;
-    font-family: "Ultra";
-    font-weight: 400;
-    font-size: 56px;
-    line-height: 64px;
-    letter-spacing: 0px;
-}
-
-.Products__photo {
-    padding-top: 165px;
-    padding-left: 48px;
-}
-
-.card-text {
-    padding-bottom: px;
-}
-
-.card-title {
-    font-family: "Ultra";
-    font-weight: 400;
-    font-size: 40px;
-    line-height: 48px;
-    letter-spacing: 0px;
-}
-
-.card-text {
-    font-family: "DM Sans";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 32px;
-    letter-spacing: 0px;
-    color: #FFFFFF80;
-}
-
-.Products__card {
+.video-section__content {
     display: flex;
-}
-
-.Products__photo2 {
-    padding-left: 450px;
-    display: flex;
-    color: #000;
-}
-
-.card-title-bread {
-    padding-left: 32px;
-    font-family: Oswald;
-    font-weight: 400;
-    font-size: 24px;
-    line-height: 32px;
-    letter-spacing: 0px;
-}
-
-.card-text2 {
-    padding-left: 32px;
-}
-
-.wrap-card {
-    display: flex;
-}
-
-.card-title {
-    padding-left: 32px;
-    font-family: "Ultra";
-    font-weight: 400;
-    font-size: 40px;
-
-    line-height: 48px;
-    letter-spacing: 0px;
-    text-align: right;
-
-
-}
-
-.wrap-card-slide {
-    display: flex;
-
-}
-
-.card-slide {
-    padding-top: 32px;
-    padding-right: 30px;
-}
-
-wrap-img {
-    width: 370;
-    height: 304;
-    opacity: 1;
-
-}
-
-.slide-title {
-    padding-top: 12px;
-    font-family: "Oswald";
-    font-weight: 400;
-    font-size: 24px;
-    line-height: 32px;
-    letter-spacing: 0px;
-}
-
-.slide-title-3 {
-    font-family: "Ultra";
-    font-weight: 400;
-    font-size: 40px;
-    line-height: 48px;
-    letter-spacing: 0px;
-    text-align: right;
-}
-
-.slide-text {
-    padding-top: 25px;
-}
-
-.button {
-    padding-bottom: 200px;
-    padding-left: 500px;
-    padding-top: 64px;
-
-
-}
-
-.slide__button {
-    font-family: "Oswald";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 100%;
-    letter-spacing: 0px;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
     text-align: center;
-    text-transform: uppercase;
-    padding: 20px 59px;
-    width: 170px;
-    height: 48px;
-    opacity: 1;
-    border: 4px solid #171B1B3D;
-    background-color: white;
-    color: #161313;
-    border-radius: 2px;
-    font-weight: bold;
 }
 
-.slide__button:hover {
-    color: #92908e;
+.video-section__icon i {
+    cursor: pointer;
+    transition: transform 0.3s;
 }
 
-.card-wrapper {
+.video-section__icon i:hover {
+    transform: scale(1.1);
+}
+
+.video-section__subtitle {
+    font-family: 'Oswald', sans-serif;
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+.video-section__title {
+    font-family: 'Ultra', serif;
+    font-size: 56px;
+}
+
+/* Products Section */
+.products {
+    padding: 100px 0;
+}
+
+.products__header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.products__subtitle {
+    font-family: 'Oswald', sans-serif;
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+.products__title {
+    font-family: 'Ultra', serif;
+    font-size: 56px;
+}
+
+.products__featured {
     display: flex;
-    color: white;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 60px;
 }
 
+.product-featured {
+    flex: 1;
+    background-size: cover;
+    background-position: center;
+    padding: 40px;
+    border-radius: 10px;
+    color: #fff;
+}
+
+.product-featured:first-child {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://via.placeholder.com/770x400');
+}
+
+.product-featured--image {
+    background-color: #f5f5f5;
+    color: #000;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.product-featured__category {
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.product-featured__title {
+    font-family: 'Ultra', serif;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.product-featured__price {
+    font-family: 'Ultra', serif;
+    font-size: 40px;
+    color: #FBB65F;
+}
+
+.products__grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+.product-card {
+    flex: 1;
+    min-width: 280px;
+    text-align: center;
+}
+
+.product-card__image {
+    width: 100%;
+    max-width: 370px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.product-card__category {
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.product-card__title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.product-card__price {
+    font-family: 'Ultra', serif;
+    font-size: 40px;
+    color: #FBB65F;
+}
+
+.products__button-wrapper {
+    text-align: center;
+}
+
+/* Process Section */
+.process {
+    background-color: #000d0b;
+    padding: 100px 0;
+    color: #fff;
+}
+
+.process__header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.process__subtitle {
+    font-family: 'Oswald', sans-serif;
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+.process__title {
+    font-family: 'Ultra', serif;
+    font-size: 56px;
+}
+
+.process__grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.process-card {
+    flex: 1;
+    min-width: 250px;
+    background-color: #fff;
+    color: #000;
+    padding: 40px 30px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.process-card--highlight {
+    background-color: #FBB65F;
+}
+
+.process-card:hover {
+    transform: translateY(-10px);
+}
+
+.process-card__number {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #999;
+}
+
+.process-card__title {
+    font-family: 'Ultra', serif;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+/* Recipes Section */
 .recipes {
     background-color: #000d0b;
+    padding: 100px 0;
+    color: #fff;
 }
 
-.recipes-text-title {
-    color: white;
-    padding-top: 217px;
+.recipes__header {
+    text-align: center;
+    margin-bottom: 60px;
 }
 
-.recipes-text {
-    font-family: "Oswald";
-    font-weight: 400;
+.recipes__subtitle {
+    font-family: 'Oswald', sans-serif;
     font-size: 16px;
-    line-height: 32px;
     letter-spacing: 3px;
-    text-align: center;
-    text-transform: uppercase;
-
+    margin-bottom: 16px;
 }
 
-.recipes-title {
-    font-family: "Ultra";
-    font-weight: 400;
+.recipes__title {
+    font-family: 'Ultra', serif;
     font-size: 56px;
-    line-height: 64px;
-    letter-spacing: 0px;
-    text-align: center;
-    padding-bottom: 70px;
-
+    max-width: 700px;
+    margin: 0 auto;
 }
 
-.recipes-card {
-    padding-left: 33px;
+.recipes__grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.recipe-card--large {
+    flex: 1.5;
+}
+
+.recipe-card {
+    background-color: #fff;
     color: #000;
-    background-color: white;
-    width: 284px;
-    height: 384px;
-    opacity: 1;
-    top: 4880px;
-    left: 135px;
-
-
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s;
 }
 
-.recipres-title {
-    padding-bottom: 32px;
-    font-family: "Ultra";
-    font-weight: 700;
-    font-size: 40px;
-    padding-top: 96px;
-    line-height: 48px;
-    letter-spacing: 0px;
-
+.recipe-card:hover {
+    transform: translateY(-5px);
 }
 
-.recipres-text {
-    color: #3333337F;
-    font-family: "DM Sans";
-    font-weight: 400;
+.recipe-card__image {
+    width: 100%;
+    height: auto;
+}
+
+.recipe-card__info {
+    padding: 20px;
+}
+
+.recipe-card__category {
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #FBB65F;
+    margin-bottom: 10px;
+}
+
+.recipe-card__title {
+    font-family: 'Ultra', serif;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.recipe-card__description {
+    color: #666;
+}
+
+.recipes__subgrid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.recipes__button-wrapper {
+    text-align: center;
+}
+
+/* Baker Section */
+.baker {
+    padding: 100px 0;
+}
+
+.baker__content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    align-items: center;
+}
+
+.baker__info {
+    flex: 1;
+}
+
+.baker__subtitle {
+    font-family: 'Oswald', sans-serif;
     font-size: 16px;
-    line-height: 32px;
-    letter-spacing: 0px;
-
+    letter-spacing: 3px;
+    margin-bottom: 16px;
 }
 
-.recipes-card1 {
+.baker__title {
+    font-family: 'Ultra', serif;
+    font-size: 56px;
+    margin-bottom: 40px;
+}
+
+.baker__role {
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.baker__name {
+    font-family: 'Oswald', sans-serif;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.baker__text {
+    color: #666;
+    max-width: 370px;
+    margin-bottom: 30px;
+}
+
+.baker__name-small {
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.baker__image {
+    flex: 1;
+}
+
+.baker__image img {
+    width: 100%;
+    max-width: 645px;
+    height: auto;
+}
+
+/* Testimonials Section */
+.testimonials {
+    padding: 100px 0;
+    background-color: #f9f9f9;
+}
+
+.testimonials__header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.testimonials__subtitle {
+    font-family: 'Oswald', sans-serif;
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+.testimonials__title {
+    font-family: 'Ultra', serif;
+    font-size: 56px;
+    max-width: 617px;
+    margin: 0 auto;
+}
+
+.testimonials__grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.testimonial-card {
+    flex: 1;
+    min-width: 300px;
+    background-color: #fff;
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.testimonial-card--highlight {
     background-color: #FBB65F;
-    color: #000;
-    padding-left: 33px;
-    color: #000;
-    width: 302px;
-    height: 384px;
-    opacity: 1;
-    top: 4864px;
-    left: 419px;
-
+    transform: translateY(-20px);
 }
 
-.recipres-text-raqam {
-    color: #3333337F;
-    font-family: "DM Sans";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 32px;
-    letter-spacing: 0px;
-}
-
-/* main section boshandi yani orta section */
-.main {
-    height: 1400px;
-    background-color: #000d0b;
-}
-
-.main-wrapper {
-    color: white;
-    width: 617px;
-    height: 128px;
-    padding-top: 185px;
-    padding-bottom: 70px;
-}
-
-.main-text {
-    color: white;
-    font-family: "Oswald";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 32px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-
-}
-
-
-.main-wrapp {
-    padding-bottom: 20px;
-    padding-top: 185px;
-}
-
-.main-title {
-    width: 700px;
-    color: white;
-    padding-bottom: 5px;
-    font-family: "Ultra";
-    font-weight: 400;
-    font-size: 56px;
-    line-height: 64px;
-    letter-spacing: 0px;
-
-}
-
-.main-woon-img {
-    margin-right: 20px;
-    color: #000;
-    background-color: white;
-    width: 570px;
-    height: 736px;
-    opacity: 1;
-    top: 5696px;
-    left: 135px;
-}
-
-.woon-text {
-    padding-left: 48px;
-    font-family: "Oswald";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 32px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    padding-bottom: 16px;
-}
-
-.woon-title {
-    padding-left: 48px;
-    font-family: "Ultra";
-    font-weight: 400;
-    font-size: 40px;
-    line-height: 48px;
-    letter-spacing: 0px;
-    padding-bottom: 18px;
-}
-
-.woon-title-main {
-    padding-left: 46px;
-    color: white;
-    width: 300px;
-    color: #3333337F;
-    font-family: "DM Sans";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 32px;
-    letter-spacing: 0px;
-}
-
-.main-wrapper {
-
-    display: flex;
-}
-
-
-.div {
-    margin-left: -320px;
-    display: flex;
-}
-
-
-.woon-img-min {
-    width: 270px;
-    height: 208px;
-    opacity: 1;
-    top: 5696px;
-    left: 735px;
-}
-
-.text_title {
-    width: 270px;
-    height: 352px;
-    opacity: 1;
-    top: 5696px;
-    left: 735px;
-
-}
-
-.main-woon-img-min3 {
-
-    margin-left: 20px;
-    padding-right: 20px;
-}
-
-.woon-text-min {
-    padding-bottom: 14px;
-    color: white;
-}
-
-.woon-title-main {
-    padding-bottom: 14px;
-    color: rgb(104, 101, 101);
-    font-family: "DM Sans";
-    font-weight: 400;
+.testimonial-card__rating {
+    color: #F5A623;
     font-size: 20px;
-    line-height: 32px;
-    letter-spacing: 0px;
+    margin-bottom: 20px;
 }
 
-.team__btn {
-    padding: 11px 59px;
-    border: 1px solid white;
-    margin-left: -400px;
-}
-
-.team__btn:hover {
-    opacity: 0.3;
-}
-
-.woon-title-min {
-
-    padding-left: 48px;
-
-}
-
-.woon-text-min {
-    padding-left: 48px;
-
-}
-
-/* baholash section boshlandi */
-.baholash__text1 {
-    font-family: " qOswald";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 32px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    padding-bottom: 16px;
-    padding-top: 217px;
-}
-
-.baholash__title1 {
-    font-family: "Ultra";
-    font-weight: 400;
-    font-size: 56px;
-    line-height: 64px;
-    letter-spacing: 0px;
-    padding-bottom: 62px;
-}
-
-.baholash__title {
-    padding-bottom: 22px;
-    font-family: "Oswald";
-    font-weight: 400;
+.testimonial-card__title {
+    font-family: 'Oswald', sans-serif;
     font-size: 24px;
-    line-height: 32px;
-    letter-spacing: 0px;
+    margin-bottom: 20px;
 }
 
-.baholash__text {
-    font-family: "DM Sans";
-    font-weight: 400;
+.testimonial-card__text {
+    color: #666;
+    line-height: 1.8;
+}
+
+/* Contact Section */
+.contact {
+    padding: 100px 0;
+}
+
+.contact__content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    align-items: center;
+}
+
+.contact__image {
+    flex: 1;
+}
+
+.contact__image img {
+    width: 100%;
+    height: auto;
+}
+
+.contact__info {
+    flex: 1;
+}
+
+.contact__subtitle {
+    font-family: 'Oswald', sans-serif;
     font-size: 16px;
-    width: 370px;
-    line-height: 32px;
-    letter-spacing: 0px;
-}
-
-.baholash__text3 {
-    padding-top: 22px;
-    padding-bottom: 16px;
-}
-
-.baholash__oshpaz {
-
-    padding-top: 192px;
-}
-
-.baholash__img {
-    width: 645px;
-    height: 624px;
-    top: 6896px;
-    left: 748px;
-    opacity: 1;
-
-}
-
-/* people section boshlandi */
-.people__div {
-    padding-top: 233px;
-    padding-left: 277px;
-    text-align: center;
-}
-
-.people__text {
-    font-family: "Oswald";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 32px;
     letter-spacing: 3px;
-    text-align: center;
-    text-transform: uppercase;
+    margin-bottom: 16px;
 }
 
-.people__title {
-    width: 617px;
-    font-family: "Ultra";
-    font-weight: 400;
+.contact__title {
+    font-family: 'Ultra', serif;
     font-size: 56px;
-    line-height: 64px;
-    letter-spacing: 0px;
-    text-align: center;
+    margin-bottom: 40px;
 }
 
-/* level section boshlandi */
-.level__card {
-    padding-left: 48px;
-    padding-top: 100px;
-    width: 384px;
-    height: 368px;
-    left: 135px;
-    opacity: 1;
-}
-
-.level {
+.contact__details {
     display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 40px;
 }
 
-.yulduzcha {
-    color: #F5A623;
-}
-
-.level__text {
-    font-family: "Oswald";
-    font-weight: 400;
-    font-size: 24px;
-    padding-top: 60px;
-    padding-bottom: 22px;
-    line-height: 32px;
-    letter-spacing: 0px;
-}
-
-.level__title {
-    color: #3333337F;
-    width: 306px;
-    font-family: "DM Sans";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 32px;
-    letter-spacing: 0px;
-
-}
-
-.level__card1 {
-    margin-top: 52px;
-    background-color: #FBB65F;
-    padding-left: 48px;
-    padding-top: 55px;
-    width: 384px;
-    height: 368px;
-    left: 135px;
-    opacity: 1;
-}
-
-.yulduzcha1 {
-    color: #F5A623;
+.contact-card {
     display: flex;
+    gap: 20px;
+    align-items: center;
 }
 
-.yulduzcha2 {
-    display: flex;
-    color: #F5D3AB;
-}
-
-.level__img {
-    margin-left: 50px;
-    border-radius: 50px;
-    width: 102px;
-    height: 102px;
-    top: 8032px;
-    left: 371px;
-    ;
-    opacity: 1;
-    color: #F5D3AB;
-}
-
-/* end-main section boshlanldi */
-
-.end-img {
-    padding-top: 273px;
-}
-
-.end--tt {
-    padding-left: 130px;
-    padding-top: 273px;
-}
-
-.end-text {
-    padding-bottom: 18px;
-    font-family: "Oswald";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 32px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-}
-
-.end-title {
-    width: 287px;
-    font-family: "Ultra";
-    font-weight: 400;
-    font-size: 56px;
-    line-height: 64px;
-    letter-spacing: 0px;
-}
-
-.card-icon-user {
-    display: flex;
-    padding-top: 62px;
-}
-
-.icon {
-    padding-left: 60px;
-}
-
-.icon__flex {
-    display: flex;
-}
-
-.icon-text {
-    padding-bottom: 12px;
-}
-
-.icon-title {
-    font-family: "Oswald";
-    font-weight: 400;
-    font-size: 24px;
-    line-height: 32px;
-    letter-spacing: 0px;
-    padding-bottom: 22px;
-}
-
-.icon-text1 {
-    width: 155px;
-    color: #3333337F;
-    font-family: "DM Sans";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 32px;
-    letter-spacing: 0px;
-    padding-bottom: 70px;
-}
-
-.icon__user-img {
-    display: flex;
+.contact-card__icon {
     width: 48px;
     height: 48px;
-    opacity: 1;
+    background-color: #FBB65F;
     border-radius: 50%;
-}
-
-.content {
-    padding-bottom: 24px;
-}
-
-.btn--primary {
-    margin-bottom: 70px;
-    padding-bottom: 70px;
-    margin-left: 150px;
-    padding: 11px 48px;
-    border: 2px solid black;
-    width: 180px;
-    height: 48px;
-    top: 9184px;
-    left: 835px;
-    opacity: 1;
-}
-
-.btn--primary:hover {
-    color: #92908e;
-}
-
-.footer-wrapper {
     display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
 }
 
-.ul-link {
-    list-style: none
+.contact-card__title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    margin-bottom: 10px;
 }
 
-/* footer boshlandi */
-.site-footer {
-    height: 300px;
-    color: white;
+.contact-card__text {
+    color: #666;
+}
+
+/* Footer */
+.footer {
     background-color: #000d0b;
+    color: #fff;
+    padding: 60px 0 30px;
 }
 
-.footer-menu {
-    padding-left: 240px;
+.footer__content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    justify-content: space-between;
+    margin-bottom: 40px;
 }
 
-.header__logo3 {
-    padding-top: 57px;
-}
-
-.bakery-title1 {
-    color: white;
+.footer__logo-title {
     font-family: 'Ultra', serif;
-    font-weight: 400;
     font-size: 56px;
-    line-height: 64px;
-    letter-spacing: 0px;
 }
 
-.footer--link {
+.footer__menu-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
 
+.footer__list {
+    list-style: none;
+}
 
-    padding-bottom: 5px;
+.footer__list li {
+    margin-bottom: 12px;
 }
 
 .footer__link {
-    color: white;
-        font-family: "DM Sans";
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 32px;
-    letter-spacing: 0px;
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
 }
 
 .footer__link:hover {
-    color: teal;
+    color: #FBB65F;
 }
 
-.footer__link-hov {
-    padding-top: 8px;
-    text-align: center;
+.footer__social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
     width: 48px;
     height: 48px;
-    opacity: 1;
-    border-radius: 5px;
-    color: white;
-    border-radius: 50px;
-    background-color: #F5AE5C;
-}
-
-.footer__link-hov:hover {
-    color: teal;
-
-}
-
-.footer-menu {
-    padding-top: 57px;
-}
-
-.footer_menu {
-    padding-bottom: 17px;
-}
-.footer-hr{
+    background-color: #FBB65F;
+    border-radius: 50%;
     display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-decoration: none;
+    transition: transform 0.3s;
 }
-.footer-end-text{
-    padding-left: 543px;
-    padding-right: 90px;
+
+.social-icon:hover {
+    transform: translateY(-5px);
 }
-.footer-end{
-    color: #FFFFFF80;
+
+.footer__divider {
+    border-color: rgba(255,255,255,0.1);
+    margin: 30px 0;
+}
+
+.footer__bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer__copyright {
+    color: rgba(255,255,255,0.5);
+}
+
+.footer__legal {
+    display: flex;
+    gap: 30px;
+}
+
+.footer__legal-link {
+    color: rgba(255,255,255,0.5);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer__legal-link:hover {
+    color: #FBB65F;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .container {
+        padding: 0 50px;
+    }
+    
+    .hero__title {
+        font-size: 56px;
+    }
+    
+    .about__title,
+    .products__title,
+    .process__title,
+    .recipes__title,
+    .baker__title,
+    .testimonials__title,
+    .contact__title {
+        font-size: 44px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 20px;
+    }
+    
+    .header__container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .header__list {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .hero__title {
+        font-size: 40px;
+    }
+    
+    .hero__subtitle {
+        font-size: 24px;
+    }
+    
+    .about__title,
+    .products__title,
+    .process__title,
+    .recipes__title,
+    .baker__title,
+    .testimonials__title,
+    .contact__title {
+        font-size: 32px;
+    }
+    
+    .features__title,
+    .process-card__title {
+        font-size: 28px;
+    }
+    
+    .testimonial-card--highlight {
+        transform: translateY(0);
+    }
+    
+    .recipes__subgrid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer__content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer__social-icons {
+        justify-content: center;
+    }
+    
+    .footer__bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer__legal {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero__title {
+        font-size: 32px;
+    }
+    
+    .btn {
+        padding: 10px 20px;
+    }
+    
+    .contact-card {
+        flex-direction: column;
+        text-align: center;
+    }
 }
